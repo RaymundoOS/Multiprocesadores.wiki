@@ -2,7 +2,12 @@ Desarrollar un programa en c que determine el histograma de una imagen .bmp en s
 
 Codigo
 
+[Codigo en C](https://github.com/RaymundoOS/Multiprocesadores/blob/main/A2.1/histogram.c)
 
 Histogramas
 
-https://user-images.githubusercontent.com/49320379/135017198-cbb2dfed-017c-4343-a61b-e7324e57abe0.png
+![Histogramas](https://user-images.githubusercontent.com/49320379/135017198-cbb2dfed-017c-4343-a61b-e7324e57abe0.png)
+
+Dimensiones y datos en terminal
+
+![Dimensiones](https://user-images.githubusercontent.com/49320379/135018257-9771a59d-be8f-4c62-8927-fd087812ea4a.png)
