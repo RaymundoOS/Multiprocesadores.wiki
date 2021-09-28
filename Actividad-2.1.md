@@ -4,6 +4,10 @@ Codigo
 
 [Codigo en C](https://github.com/RaymundoOS/Multiprocesadores/blob/main/A2.1/histogram.c)
 
+Imagen
+
+![as](https://user-images.githubusercontent.com/49320379/135018761-c2006b78-385f-42e7-9ffa-a6df18c00747.jpg)
+
 Histogramas
 
 ![Histogramas](https://user-images.githubusercontent.com/49320379/135017198-cbb2dfed-017c-4343-a61b-e7324e57abe0.png)
